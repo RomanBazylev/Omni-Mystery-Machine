@@ -1,27 +1,6 @@
 {
   "videos": [
     {
-      "video_id": "RFRVocsprdQ",
-      "title": "🕳️ The Emptiest Place in Space Is Terrifying #Shorts",
-      "topic": "the Bootes Void",
-      "tags": [
-        "space",
-        "bootes void",
-        "mystery",
-        "cosmos",
-        "shorts",
-        "science",
-        "facts"
-      ],
-      "uploaded_at": "2026-09-26T09:01:50.686311+00:00",
-      "stats": {
-        "views": 42,
-        "likes": 0,
-        "comments": 0,
-        "fetched_at": "2026-10-03T03:01:46.715167+00:00"
-      }
-    },
-    {
       "video_id": "iZmeH-UHB9I",
       "title": "🕳️ The Emptiest Place in Space Is Terrifying #Shorts",
       "topic": "the Bootes Void",
@@ -4036,7 +4015,7 @@
         "views": 479,
         "likes": 18,
         "comments": 0,
-        "fetched_at": "2026-11-30T05:17:42.014419+00:00"
+        "fetched_at": "2026-11-30T20:39:39.797234+00:00"
       }
     },
     {
@@ -4058,7 +4037,7 @@
         "views": 165,
         "likes": 3,
         "comments": 0,
-        "fetched_at": "2026-11-30T05:17:42.014419+00:00"
+        "fetched_at": "2026-11-30T20:39:39.797234+00:00"
       }
     },
     {
@@ -4079,7 +4058,7 @@
         "views": 965,
         "likes": 21,
         "comments": 0,
-        "fetched_at": "2026-11-30T05:17:42.014419+00:00"
+        "fetched_at": "2026-11-30T20:39:39.797234+00:00"
       }
     },
     {
@@ -4101,7 +4080,7 @@
         "views": 880,
         "likes": 26,
         "comments": 0,
-        "fetched_at": "2026-11-30T05:17:42.014419+00:00"
+        "fetched_at": "2026-11-30T20:39:39.797234+00:00"
       }
     },
     {
@@ -4123,7 +4102,7 @@
         "views": 1013,
         "likes": 28,
         "comments": 0,
-        "fetched_at": "2026-11-30T05:17:42.014419+00:00"
+        "fetched_at": "2026-11-30T20:39:39.797234+00:00"
       }
     },
     {
@@ -4144,7 +4123,7 @@
         "views": 264,
         "likes": 9,
         "comments": 0,
-        "fetched_at": "2026-11-30T05:17:42.014419+00:00"
+        "fetched_at": "2026-11-30T20:39:39.797234+00:00"
       }
     },
     {
@@ -4166,7 +4145,7 @@
         "views": 35,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-11-30T05:17:42.014419+00:00"
+        "fetched_at": "2026-11-30T20:39:39.797234+00:00"
       }
     },
     {
@@ -4187,7 +4166,7 @@
         "views": 285,
         "likes": 13,
         "comments": 1,
-        "fetched_at": "2026-11-30T05:17:42.014419+00:00"
+        "fetched_at": "2026-11-30T20:39:39.797234+00:00"
       }
     },
     {
@@ -4208,7 +4187,7 @@
         "views": 236,
         "likes": 8,
         "comments": 0,
-        "fetched_at": "2026-11-30T05:17:42.014419+00:00"
+        "fetched_at": "2026-11-30T20:39:39.797234+00:00"
       }
     },
     {
@@ -4229,7 +4208,7 @@
         "views": 1030,
         "likes": 21,
         "comments": 0,
-        "fetched_at": "2026-11-30T05:17:42.014419+00:00"
+        "fetched_at": "2026-11-30T20:39:39.797234+00:00"
       }
     },
     {
@@ -4247,10 +4226,10 @@
       ],
       "uploaded_at": "2026-11-29T12:55:09.481091+00:00",
       "stats": {
-        "views": 289,
-        "likes": 12,
+        "views": 325,
+        "likes": 13,
         "comments": 1,
-        "fetched_at": "2026-11-30T05:17:42.014419+00:00"
+        "fetched_at": "2026-11-30T20:39:39.797234+00:00"
       }
     },
     {
@@ -4268,10 +4247,10 @@
       ],
       "uploaded_at": "2026-11-29T22:28:08.023524+00:00",
       "stats": {
-        "views": 445,
-        "likes": 21,
+        "views": 487,
+        "likes": 23,
         "comments": 1,
-        "fetched_at": "2026-11-30T05:17:42.014419+00:00"
+        "fetched_at": "2026-11-30T20:39:39.797234+00:00"
       }
     },
     {
@@ -4289,6 +4268,27 @@
         "facts"
       ],
       "uploaded_at": "2026-11-30T05:25:48.042576+00:00",
+      "stats": {
+        "views": 34,
+        "likes": 1,
+        "comments": 0,
+        "fetched_at": "2026-11-30T20:39:39.797234+00:00"
+      }
+    },
+    {
+      "video_id": "qA-QdohjucQ",
+      "title": "🕳️ The Emptiest Place in Space Is Terrifying #Shorts",
+      "topic": "the Bootes Void",
+      "tags": [
+        "space",
+        "bootes void",
+        "mystery",
+        "cosmos",
+        "shorts",
+        "science",
+        "facts"
+      ],
+      "uploaded_at": "2026-11-30T20:44:47.190280+00:00",
       "stats": null
     }
   ]

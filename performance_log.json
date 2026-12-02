@@ -1,27 +1,6 @@
 {
   "videos": [
     {
-      "video_id": "IyoUxxEAIxU",
-      "title": "📡 The WOW Signal Still Can't Be Explained #Shorts",
-      "topic": "the Wow Signal from 1977",
-      "tags": [
-        "space",
-        "mystery",
-        "wow signal",
-        "aliens",
-        "shorts",
-        "science",
-        "facts"
-      ],
-      "uploaded_at": "2026-09-26T19:02:09.152880+00:00",
-      "stats": {
-        "views": 22,
-        "likes": 2,
-        "comments": 0,
-        "fetched_at": "2026-10-03T18:54:23.832241+00:00"
-      }
-    },
-    {
       "video_id": "LozbDrA1hHE",
       "title": "🛸 The Alien Object That Flew Through Our Solar System #Shorts",
       "topic": "Oumuamua interstellar object",
@@ -4037,7 +4016,7 @@
         "views": 965,
         "likes": 21,
         "comments": 0,
-        "fetched_at": "2026-12-02T06:31:45.073859+00:00"
+        "fetched_at": "2026-12-02T13:24:14.013874+00:00"
       }
     },
     {
@@ -4059,7 +4038,7 @@
         "views": 880,
         "likes": 26,
         "comments": 0,
-        "fetched_at": "2026-12-02T06:31:45.073859+00:00"
+        "fetched_at": "2026-12-02T13:24:14.013874+00:00"
       }
     },
     {
@@ -4081,7 +4060,7 @@
         "views": 1013,
         "likes": 28,
         "comments": 0,
-        "fetched_at": "2026-12-02T06:31:45.073859+00:00"
+        "fetched_at": "2026-12-02T13:24:14.013874+00:00"
       }
     },
     {
@@ -4102,7 +4081,7 @@
         "views": 264,
         "likes": 9,
         "comments": 0,
-        "fetched_at": "2026-12-02T06:31:45.073859+00:00"
+        "fetched_at": "2026-12-02T13:24:14.013874+00:00"
       }
     },
     {
@@ -4124,7 +4103,7 @@
         "views": 35,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-02T06:31:45.073859+00:00"
+        "fetched_at": "2026-12-02T13:24:14.013874+00:00"
       }
     },
     {
@@ -4145,7 +4124,7 @@
         "views": 285,
         "likes": 13,
         "comments": 1,
-        "fetched_at": "2026-12-02T06:31:45.073859+00:00"
+        "fetched_at": "2026-12-02T13:24:14.013874+00:00"
       }
     },
     {
@@ -4166,7 +4145,7 @@
         "views": 236,
         "likes": 8,
         "comments": 0,
-        "fetched_at": "2026-12-02T06:31:45.073859+00:00"
+        "fetched_at": "2026-12-02T13:24:14.013874+00:00"
       }
     },
     {
@@ -4187,7 +4166,7 @@
         "views": 1030,
         "likes": 21,
         "comments": 0,
-        "fetched_at": "2026-12-02T06:31:45.073859+00:00"
+        "fetched_at": "2026-12-02T13:24:14.013874+00:00"
       }
     },
     {
@@ -4208,7 +4187,7 @@
         "views": 373,
         "likes": 15,
         "comments": 1,
-        "fetched_at": "2026-12-02T06:31:45.073859+00:00"
+        "fetched_at": "2026-12-02T13:24:14.013874+00:00"
       }
     },
     {
@@ -4226,10 +4205,10 @@
       ],
       "uploaded_at": "2026-11-29T22:28:08.023524+00:00",
       "stats": {
-        "views": 548,
+        "views": 550,
         "likes": 26,
         "comments": 1,
-        "fetched_at": "2026-12-02T06:31:45.073859+00:00"
+        "fetched_at": "2026-12-02T13:24:14.013874+00:00"
       }
     },
     {
@@ -4251,7 +4230,7 @@
         "views": 46,
         "likes": 1,
         "comments": 0,
-        "fetched_at": "2026-12-02T06:31:45.073859+00:00"
+        "fetched_at": "2026-12-02T13:24:14.013874+00:00"
       }
     },
     {
@@ -4269,10 +4248,10 @@
       ],
       "uploaded_at": "2026-11-30T20:44:47.190280+00:00",
       "stats": {
-        "views": 386,
+        "views": 421,
         "likes": 11,
         "comments": 0,
-        "fetched_at": "2026-12-02T06:31:45.073859+00:00"
+        "fetched_at": "2026-12-02T13:24:14.013874+00:00"
       }
     },
     {
@@ -4290,11 +4269,27 @@
       ],
       "uploaded_at": "2026-12-01T13:19:52.354369+00:00",
       "stats": {
-        "views": 399,
+        "views": 426,
         "likes": 12,
         "comments": 0,
-        "fetched_at": "2026-12-02T06:31:45.073859+00:00"
+        "fetched_at": "2026-12-02T13:24:14.013874+00:00"
       }
+    },
+    {
+      "video_id": "4yHjszi-suA",
+      "title": "📡 The WOW Signal Still Can't Be Explained #Shorts",
+      "topic": "the Wow Signal from 1977",
+      "tags": [
+        "space",
+        "mystery",
+        "wow signal",
+        "aliens",
+        "shorts",
+        "science",
+        "facts"
+      ],
+      "uploaded_at": "2026-12-02T13:32:48.163057+00:00",
+      "stats": null
     }
   ]
 }

@@ -1,28 +1,6 @@
 {
   "videos": [
     {
-      "video_id": "LozbDrA1hHE",
-      "title": "🛸 The Alien Object That Flew Through Our Solar System #Shorts",
-      "topic": "Oumuamua interstellar object",
-      "tags": [
-        "oumuamua",
-        "aliens",
-        "space",
-        "interstellar",
-        "mystery",
-        "shorts",
-        "science",
-        "facts"
-      ],
-      "uploaded_at": "2026-09-26T22:25:14.769092+00:00",
-      "stats": {
-        "views": 23,
-        "likes": 0,
-        "comments": 0,
-        "fetched_at": "2026-10-03T18:54:23.832241+00:00"
-      }
-    },
-    {
       "video_id": "itaNkLA0xKs",
       "title": "🌊 36,000 Feet Deep — What Lives Down There? #Shorts",
       "topic": "the Mariana Trench",
@@ -4081,7 +4059,7 @@
         "views": 264,
         "likes": 9,
         "comments": 0,
-        "fetched_at": "2026-12-03T10:58:29.474270+00:00"
+        "fetched_at": "2026-12-03T17:40:20.618386+00:00"
       }
     },
     {
@@ -4103,7 +4081,7 @@
         "views": 35,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-03T10:58:29.474270+00:00"
+        "fetched_at": "2026-12-03T17:40:20.618386+00:00"
       }
     },
     {
@@ -4124,7 +4102,7 @@
         "views": 285,
         "likes": 13,
         "comments": 1,
-        "fetched_at": "2026-12-03T10:58:29.474270+00:00"
+        "fetched_at": "2026-12-03T17:40:20.618386+00:00"
       }
     },
     {
@@ -4145,7 +4123,7 @@
         "views": 236,
         "likes": 8,
         "comments": 0,
-        "fetched_at": "2026-12-03T10:58:29.474270+00:00"
+        "fetched_at": "2026-12-03T17:40:20.618386+00:00"
       }
     },
     {
@@ -4166,7 +4144,7 @@
         "views": 1030,
         "likes": 21,
         "comments": 0,
-        "fetched_at": "2026-12-03T10:58:29.474270+00:00"
+        "fetched_at": "2026-12-03T17:40:20.618386+00:00"
       }
     },
     {
@@ -4187,7 +4165,7 @@
         "views": 373,
         "likes": 15,
         "comments": 1,
-        "fetched_at": "2026-12-03T10:58:29.474270+00:00"
+        "fetched_at": "2026-12-03T17:40:20.618386+00:00"
       }
     },
     {
@@ -4208,7 +4186,7 @@
         "views": 550,
         "likes": 26,
         "comments": 1,
-        "fetched_at": "2026-12-03T10:58:29.474270+00:00"
+        "fetched_at": "2026-12-03T17:40:20.618386+00:00"
       }
     },
     {
@@ -4230,7 +4208,7 @@
         "views": 46,
         "likes": 1,
         "comments": 0,
-        "fetched_at": "2026-12-03T10:58:29.474270+00:00"
+        "fetched_at": "2026-12-03T17:40:20.618386+00:00"
       }
     },
     {
@@ -4251,7 +4229,7 @@
         "views": 445,
         "likes": 14,
         "comments": 0,
-        "fetched_at": "2026-12-03T10:58:29.474270+00:00"
+        "fetched_at": "2026-12-03T17:40:20.618386+00:00"
       }
     },
     {
@@ -4269,10 +4247,10 @@
       ],
       "uploaded_at": "2026-12-01T13:19:52.354369+00:00",
       "stats": {
-        "views": 508,
-        "likes": 14,
+        "views": 521,
+        "likes": 15,
         "comments": 0,
-        "fetched_at": "2026-12-03T10:58:29.474270+00:00"
+        "fetched_at": "2026-12-03T17:40:20.618386+00:00"
       }
     },
     {
@@ -4290,11 +4268,27 @@
       ],
       "uploaded_at": "2026-12-02T13:32:48.163057+00:00",
       "stats": {
-        "views": 439,
-        "likes": 17,
+        "views": 444,
+        "likes": 18,
         "comments": 0,
-        "fetched_at": "2026-12-03T10:58:29.474270+00:00"
+        "fetched_at": "2026-12-03T17:40:20.618386+00:00"
       }
+    },
+    {
+      "video_id": "hRTxQzqPd1w",
+      "title": "📡 The WOW Signal Still Can't Be Explained #Shorts",
+      "topic": "the Wow Signal from 1977",
+      "tags": [
+        "space",
+        "mystery",
+        "wow signal",
+        "aliens",
+        "shorts",
+        "science",
+        "facts"
+      ],
+      "uploaded_at": "2026-12-03T17:48:39.436172+00:00",
+      "stats": null
     }
   ]
 }

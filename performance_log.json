@@ -1,28 +1,6 @@
 {
   "videos": [
     {
-      "video_id": "krFJmHNV9e4",
-      "title": "🛸 The Alien Object That Flew Through Our Solar System #Shorts",
-      "topic": "Oumuamua interstellar object",
-      "tags": [
-        "oumuamua",
-        "aliens",
-        "space",
-        "interstellar",
-        "mystery",
-        "shorts",
-        "science",
-        "facts"
-      ],
-      "uploaded_at": "2026-09-27T09:48:15.729498+00:00",
-      "stats": {
-        "views": 33,
-        "likes": 1,
-        "comments": 1,
-        "fetched_at": "2026-10-04T03:30:50.827309+00:00"
-      }
-    },
-    {
       "video_id": "ylKopLw7HyA",
       "title": "🕳️ The Emptiest Place in Space Is Terrifying #Shorts",
       "topic": "the Bootes Void",
@@ -4101,7 +4079,7 @@
         "views": 236,
         "likes": 8,
         "comments": 0,
-        "fetched_at": "2026-12-04T17:43:02.276379+00:00"
+        "fetched_at": "2026-12-04T20:06:52.821293+00:00"
       }
     },
     {
@@ -4122,7 +4100,7 @@
         "views": 1030,
         "likes": 21,
         "comments": 0,
-        "fetched_at": "2026-12-04T17:43:02.276379+00:00"
+        "fetched_at": "2026-12-04T20:06:52.821293+00:00"
       }
     },
     {
@@ -4140,10 +4118,10 @@
       ],
       "uploaded_at": "2026-11-29T12:55:09.481091+00:00",
       "stats": {
-        "views": 373,
+        "views": 374,
         "likes": 15,
         "comments": 1,
-        "fetched_at": "2026-12-04T17:43:02.276379+00:00"
+        "fetched_at": "2026-12-04T20:06:52.821293+00:00"
       }
     },
     {
@@ -4161,10 +4139,10 @@
       ],
       "uploaded_at": "2026-11-29T22:28:08.023524+00:00",
       "stats": {
-        "views": 549,
+        "views": 550,
         "likes": 26,
         "comments": 1,
-        "fetched_at": "2026-12-04T17:43:02.276379+00:00"
+        "fetched_at": "2026-12-04T20:06:52.821293+00:00"
       }
     },
     {
@@ -4183,10 +4161,10 @@
       ],
       "uploaded_at": "2026-11-30T05:25:48.042576+00:00",
       "stats": {
-        "views": 46,
+        "views": 47,
         "likes": 1,
         "comments": 0,
-        "fetched_at": "2026-12-04T17:43:02.276379+00:00"
+        "fetched_at": "2026-12-04T20:06:52.821293+00:00"
       }
     },
     {
@@ -4204,10 +4182,10 @@
       ],
       "uploaded_at": "2026-11-30T20:44:47.190280+00:00",
       "stats": {
-        "views": 444,
+        "views": 445,
         "likes": 14,
         "comments": 0,
-        "fetched_at": "2026-12-04T17:43:02.276379+00:00"
+        "fetched_at": "2026-12-04T20:06:52.821293+00:00"
       }
     },
     {
@@ -4225,10 +4203,10 @@
       ],
       "uploaded_at": "2026-12-01T13:19:52.354369+00:00",
       "stats": {
-        "views": 531,
+        "views": 532,
         "likes": 15,
         "comments": 0,
-        "fetched_at": "2026-12-04T17:43:02.276379+00:00"
+        "fetched_at": "2026-12-04T20:06:52.821293+00:00"
       }
     },
     {
@@ -4246,10 +4224,10 @@
       ],
       "uploaded_at": "2026-12-02T13:32:48.163057+00:00",
       "stats": {
-        "views": 504,
+        "views": 520,
         "likes": 21,
         "comments": 0,
-        "fetched_at": "2026-12-04T17:43:02.276379+00:00"
+        "fetched_at": "2026-12-04T20:06:52.821293+00:00"
       }
     },
     {
@@ -4267,10 +4245,10 @@
       ],
       "uploaded_at": "2026-12-03T17:48:39.436172+00:00",
       "stats": {
-        "views": 200,
+        "views": 210,
         "likes": 3,
         "comments": 0,
-        "fetched_at": "2026-12-04T17:43:02.276379+00:00"
+        "fetched_at": "2026-12-04T20:06:52.821293+00:00"
       }
     },
     {
@@ -4288,11 +4266,28 @@
       ],
       "uploaded_at": "2026-12-04T10:11:05.183053+00:00",
       "stats": {
-        "views": 494,
-        "likes": 26,
+        "views": 696,
+        "likes": 27,
         "comments": 1,
-        "fetched_at": "2026-12-04T17:43:02.276379+00:00"
+        "fetched_at": "2026-12-04T20:06:52.821293+00:00"
       }
+    },
+    {
+      "video_id": "fen63ZTk1eE",
+      "title": "🛸 The Alien Object That Flew Through Our Solar System #Shorts",
+      "topic": "Oumuamua interstellar object",
+      "tags": [
+        "oumuamua",
+        "aliens",
+        "space",
+        "interstellar",
+        "mystery",
+        "shorts",
+        "science",
+        "facts"
+      ],
+      "uploaded_at": "2026-12-04T20:15:51.164240+00:00",
+      "stats": null
     }
   ]
 }

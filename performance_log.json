@@ -1,28 +1,6 @@
 {
   "videos": [
     {
-      "video_id": "9LDWYTWSNVQ",
-      "title": "🛸 The Alien Object That Flew Through Our Solar System #Shorts",
-      "topic": "Oumuamua interstellar object",
-      "tags": [
-        "oumuamua",
-        "aliens",
-        "space",
-        "interstellar",
-        "mystery",
-        "shorts",
-        "science",
-        "facts"
-      ],
-      "uploaded_at": "2026-09-28T10:25:03.898856+00:00",
-      "stats": {
-        "views": 20,
-        "likes": 2,
-        "comments": 0,
-        "fetched_at": "2026-10-05T03:10:17.272941+00:00"
-      }
-    },
-    {
       "video_id": "j3bfJT7ZP1I",
       "title": "🕳️ The Emptiest Place in Space Is Terrifying #Shorts",
       "topic": "the Bootes Void",
@@ -4058,7 +4036,7 @@
         "views": 375,
         "likes": 15,
         "comments": 1,
-        "fetched_at": "2026-12-06T01:21:43.156522+00:00"
+        "fetched_at": "2026-12-06T12:46:11.652040+00:00"
       }
     },
     {
@@ -4079,7 +4057,7 @@
         "views": 550,
         "likes": 26,
         "comments": 1,
-        "fetched_at": "2026-12-06T01:21:43.156522+00:00"
+        "fetched_at": "2026-12-06T12:46:11.652040+00:00"
       }
     },
     {
@@ -4101,7 +4079,7 @@
         "views": 47,
         "likes": 1,
         "comments": 0,
-        "fetched_at": "2026-12-06T01:21:43.156522+00:00"
+        "fetched_at": "2026-12-06T12:46:11.652040+00:00"
       }
     },
     {
@@ -4122,7 +4100,7 @@
         "views": 446,
         "likes": 14,
         "comments": 0,
-        "fetched_at": "2026-12-06T01:21:43.156522+00:00"
+        "fetched_at": "2026-12-06T12:46:11.652040+00:00"
       }
     },
     {
@@ -4143,7 +4121,7 @@
         "views": 532,
         "likes": 15,
         "comments": 0,
-        "fetched_at": "2026-12-06T01:21:43.156522+00:00"
+        "fetched_at": "2026-12-06T12:46:11.652040+00:00"
       }
     },
     {
@@ -4164,7 +4142,7 @@
         "views": 520,
         "likes": 21,
         "comments": 0,
-        "fetched_at": "2026-12-06T01:21:43.156522+00:00"
+        "fetched_at": "2026-12-06T12:46:11.652040+00:00"
       }
     },
     {
@@ -4185,7 +4163,7 @@
         "views": 269,
         "likes": 6,
         "comments": 1,
-        "fetched_at": "2026-12-06T01:21:43.156522+00:00"
+        "fetched_at": "2026-12-06T12:46:11.652040+00:00"
       }
     },
     {
@@ -4203,10 +4181,10 @@
       ],
       "uploaded_at": "2026-12-04T10:11:05.183053+00:00",
       "stats": {
-        "views": 990,
+        "views": 1016,
         "likes": 33,
         "comments": 1,
-        "fetched_at": "2026-12-06T01:21:43.156522+00:00"
+        "fetched_at": "2026-12-06T12:46:11.652040+00:00"
       }
     },
     {
@@ -4225,10 +4203,10 @@
       ],
       "uploaded_at": "2026-12-04T20:15:51.164240+00:00",
       "stats": {
-        "views": 382,
+        "views": 429,
         "likes": 6,
         "comments": 0,
-        "fetched_at": "2026-12-06T01:21:43.156522+00:00"
+        "fetched_at": "2026-12-06T12:46:11.652040+00:00"
       }
     },
     {
@@ -4247,10 +4225,10 @@
       ],
       "uploaded_at": "2026-12-05T05:27:03.753405+00:00",
       "stats": {
-        "views": 336,
-        "likes": 14,
+        "views": 369,
+        "likes": 16,
         "comments": 1,
-        "fetched_at": "2026-12-06T01:21:43.156522+00:00"
+        "fetched_at": "2026-12-06T12:46:11.652040+00:00"
       }
     },
     {
@@ -4268,10 +4246,10 @@
       ],
       "uploaded_at": "2026-12-05T16:50:17.570329+00:00",
       "stats": {
-        "views": 164,
-        "likes": 8,
+        "views": 243,
+        "likes": 9,
         "comments": 1,
-        "fetched_at": "2026-12-06T01:21:43.156522+00:00"
+        "fetched_at": "2026-12-06T12:46:11.652040+00:00"
       }
     },
     {
@@ -4288,6 +4266,27 @@
         "facts"
       ],
       "uploaded_at": "2026-12-06T01:28:04.285467+00:00",
+      "stats": {
+        "views": 1130,
+        "likes": 38,
+        "comments": 1,
+        "fetched_at": "2026-12-06T12:46:11.652040+00:00"
+      }
+    },
+    {
+      "video_id": "xGjDtM6tQrU",
+      "title": "🕳️ The Emptiest Place in Space Is Terrifying #Shorts",
+      "topic": "the Bootes Void",
+      "tags": [
+        "space",
+        "bootes void",
+        "mystery",
+        "cosmos",
+        "shorts",
+        "science",
+        "facts"
+      ],
+      "uploaded_at": "2026-12-06T12:53:43.925215+00:00",
       "stats": null
     }
   ]

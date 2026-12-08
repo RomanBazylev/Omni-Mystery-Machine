@@ -1,27 +1,6 @@
 {
   "videos": [
     {
-      "video_id": "RGcduSNPajM",
-      "title": "🕳️ The Emptiest Place in Space Is Terrifying #Shorts",
-      "topic": "the Bootes Void",
-      "tags": [
-        "space",
-        "bootes void",
-        "mystery",
-        "cosmos",
-        "shorts",
-        "science",
-        "facts"
-      ],
-      "uploaded_at": "2026-09-29T00:11:25.675618+00:00",
-      "stats": {
-        "views": 20,
-        "likes": 0,
-        "comments": 0,
-        "fetched_at": "2026-10-05T17:52:46.043754+00:00"
-      }
-    },
-    {
       "video_id": "kGBSEgsgPMA",
       "title": "🌊 36,000 Feet Deep — What Lives Down There? #Shorts",
       "topic": "the Mariana Trench",
@@ -4100,7 +4079,7 @@
         "views": 532,
         "likes": 15,
         "comments": 0,
-        "fetched_at": "2026-12-07T22:28:52.431368+00:00"
+        "fetched_at": "2026-12-08T09:06:19.270182+00:00"
       }
     },
     {
@@ -4121,7 +4100,7 @@
         "views": 520,
         "likes": 21,
         "comments": 0,
-        "fetched_at": "2026-12-07T22:28:52.431368+00:00"
+        "fetched_at": "2026-12-08T09:06:19.270182+00:00"
       }
     },
     {
@@ -4142,7 +4121,7 @@
         "views": 269,
         "likes": 6,
         "comments": 1,
-        "fetched_at": "2026-12-07T22:28:52.431368+00:00"
+        "fetched_at": "2026-12-08T09:06:19.270182+00:00"
       }
     },
     {
@@ -4163,7 +4142,7 @@
         "views": 1018,
         "likes": 32,
         "comments": 1,
-        "fetched_at": "2026-12-07T22:28:52.431368+00:00"
+        "fetched_at": "2026-12-08T09:06:19.270182+00:00"
       }
     },
     {
@@ -4185,7 +4164,7 @@
         "views": 476,
         "likes": 8,
         "comments": 0,
-        "fetched_at": "2026-12-07T22:28:52.431368+00:00"
+        "fetched_at": "2026-12-08T09:06:19.270182+00:00"
       }
     },
     {
@@ -4207,7 +4186,7 @@
         "views": 419,
         "likes": 21,
         "comments": 1,
-        "fetched_at": "2026-12-07T22:28:52.431368+00:00"
+        "fetched_at": "2026-12-08T09:06:19.270182+00:00"
       }
     },
     {
@@ -4225,10 +4204,10 @@
       ],
       "uploaded_at": "2026-12-05T16:50:17.570329+00:00",
       "stats": {
-        "views": 399,
+        "views": 404,
         "likes": 13,
         "comments": 1,
-        "fetched_at": "2026-12-07T22:28:52.431368+00:00"
+        "fetched_at": "2026-12-08T09:06:19.270182+00:00"
       }
     },
     {
@@ -4246,10 +4225,10 @@
       ],
       "uploaded_at": "2026-12-06T01:28:04.285467+00:00",
       "stats": {
-        "views": 1153,
+        "views": 1155,
         "likes": 38,
         "comments": 1,
-        "fetched_at": "2026-12-07T22:28:52.431368+00:00"
+        "fetched_at": "2026-12-08T09:06:19.270182+00:00"
       }
     },
     {
@@ -4267,10 +4246,10 @@
       ],
       "uploaded_at": "2026-12-06T12:53:43.925215+00:00",
       "stats": {
-        "views": 1088,
+        "views": 1097,
         "likes": 33,
         "comments": 2,
-        "fetched_at": "2026-12-07T22:28:52.431368+00:00"
+        "fetched_at": "2026-12-08T09:06:19.270182+00:00"
       }
     },
     {
@@ -4289,11 +4268,28 @@
       ],
       "uploaded_at": "2026-12-07T05:29:17.302976+00:00",
       "stats": {
-        "views": 1133,
+        "views": 1136,
         "likes": 45,
         "comments": 1,
-        "fetched_at": "2026-12-07T22:28:52.431368+00:00"
+        "fetched_at": "2026-12-08T09:06:19.270182+00:00"
       }
+    },
+    {
+      "video_id": "UyYwXU_UOzw",
+      "title": "🌊 36,000 Feet Deep — What Lives Down There? #Shorts",
+      "topic": "the Mariana Trench",
+      "tags": [
+        "ocean",
+        "mariana trench",
+        "deep sea",
+        "mystery",
+        "shorts",
+        "science",
+        "facts",
+        "space"
+      ],
+      "uploaded_at": "2026-12-08T09:12:33.500541+00:00",
+      "stats": null
     }
   ]
 }

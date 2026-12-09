@@ -1,27 +1,6 @@
 {
   "videos": [
     {
-      "video_id": "63JST9Tvpcw",
-      "title": "📡 The WOW Signal Still Can't Be Explained #Shorts",
-      "topic": "the Wow Signal from 1977",
-      "tags": [
-        "space",
-        "mystery",
-        "wow signal",
-        "aliens",
-        "shorts",
-        "science",
-        "facts"
-      ],
-      "uploaded_at": "2026-09-29T17:28:25.123882+00:00",
-      "stats": {
-        "views": 14,
-        "likes": 0,
-        "comments": 0,
-        "fetched_at": "2026-10-06T15:41:25.124288+00:00"
-      }
-    },
-    {
       "video_id": "5DZRrqVWa1A",
       "title": "🕳️ The Emptiest Place in Space Is Terrifying #Shorts",
       "topic": "the Bootes Void",
@@ -4078,7 +4057,7 @@
         "views": 520,
         "likes": 21,
         "comments": 0,
-        "fetched_at": "2026-12-08T22:50:44.552705+00:00"
+        "fetched_at": "2026-12-09T08:41:47.578143+00:00"
       }
     },
     {
@@ -4096,10 +4075,10 @@
       ],
       "uploaded_at": "2026-12-03T17:48:39.436172+00:00",
       "stats": {
-        "views": 269,
+        "views": 270,
         "likes": 6,
         "comments": 1,
-        "fetched_at": "2026-12-08T22:50:44.552705+00:00"
+        "fetched_at": "2026-12-09T08:41:47.578143+00:00"
       }
     },
     {
@@ -4120,7 +4099,7 @@
         "views": 1018,
         "likes": 32,
         "comments": 1,
-        "fetched_at": "2026-12-08T22:50:44.552705+00:00"
+        "fetched_at": "2026-12-09T08:41:47.578143+00:00"
       }
     },
     {
@@ -4139,10 +4118,10 @@
       ],
       "uploaded_at": "2026-12-04T20:15:51.164240+00:00",
       "stats": {
-        "views": 476,
+        "views": 477,
         "likes": 8,
         "comments": 0,
-        "fetched_at": "2026-12-08T22:50:44.552705+00:00"
+        "fetched_at": "2026-12-09T08:41:47.578143+00:00"
       }
     },
     {
@@ -4164,7 +4143,7 @@
         "views": 420,
         "likes": 21,
         "comments": 1,
-        "fetched_at": "2026-12-08T22:50:44.552705+00:00"
+        "fetched_at": "2026-12-09T08:41:47.578143+00:00"
       }
     },
     {
@@ -4182,10 +4161,10 @@
       ],
       "uploaded_at": "2026-12-05T16:50:17.570329+00:00",
       "stats": {
-        "views": 404,
+        "views": 402,
         "likes": 13,
         "comments": 1,
-        "fetched_at": "2026-12-08T22:50:44.552705+00:00"
+        "fetched_at": "2026-12-09T08:41:47.578143+00:00"
       }
     },
     {
@@ -4203,10 +4182,10 @@
       ],
       "uploaded_at": "2026-12-06T01:28:04.285467+00:00",
       "stats": {
-        "views": 1158,
+        "views": 1160,
         "likes": 39,
         "comments": 1,
-        "fetched_at": "2026-12-08T22:50:44.552705+00:00"
+        "fetched_at": "2026-12-09T08:41:47.578143+00:00"
       }
     },
     {
@@ -4224,10 +4203,10 @@
       ],
       "uploaded_at": "2026-12-06T12:53:43.925215+00:00",
       "stats": {
-        "views": 1101,
+        "views": 1102,
         "likes": 33,
         "comments": 2,
-        "fetched_at": "2026-12-08T22:50:44.552705+00:00"
+        "fetched_at": "2026-12-09T08:41:47.578143+00:00"
       }
     },
     {
@@ -4246,10 +4225,10 @@
       ],
       "uploaded_at": "2026-12-07T05:29:17.302976+00:00",
       "stats": {
-        "views": 1139,
+        "views": 1142,
         "likes": 46,
         "comments": 1,
-        "fetched_at": "2026-12-08T22:50:44.552705+00:00"
+        "fetched_at": "2026-12-09T08:41:47.578143+00:00"
       }
     },
     {
@@ -4268,10 +4247,10 @@
       ],
       "uploaded_at": "2026-12-08T09:12:33.500541+00:00",
       "stats": {
-        "views": 515,
+        "views": 568,
         "likes": 9,
         "comments": 0,
-        "fetched_at": "2026-12-08T22:50:44.552705+00:00"
+        "fetched_at": "2026-12-09T08:41:47.578143+00:00"
       }
     },
     {
@@ -4288,6 +4267,28 @@
         "facts"
       ],
       "uploaded_at": "2026-12-08T22:57:26.349222+00:00",
+      "stats": {
+        "views": 517,
+        "likes": 19,
+        "comments": 1,
+        "fetched_at": "2026-12-09T08:41:47.578143+00:00"
+      }
+    },
+    {
+      "video_id": "5IJNbINvYQs",
+      "title": "🛸 The Alien Object That Flew Through Our Solar System #Shorts",
+      "topic": "Oumuamua interstellar object",
+      "tags": [
+        "oumuamua",
+        "aliens",
+        "space",
+        "interstellar",
+        "mystery",
+        "shorts",
+        "science",
+        "facts"
+      ],
+      "uploaded_at": "2026-12-09T08:50:36.822340+00:00",
       "stats": null
     }
   ]

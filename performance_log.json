@@ -1,27 +1,6 @@
 {
   "videos": [
     {
-      "video_id": "5DZRrqVWa1A",
-      "title": "🕳️ The Emptiest Place in Space Is Terrifying #Shorts",
-      "topic": "the Bootes Void",
-      "tags": [
-        "space",
-        "bootes void",
-        "mystery",
-        "cosmos",
-        "shorts",
-        "science",
-        "facts"
-      ],
-      "uploaded_at": "2026-09-29T23:24:20.540093+00:00",
-      "stats": {
-        "views": 408,
-        "likes": 12,
-        "comments": 2,
-        "fetched_at": "2026-10-06T17:38:33.191313+00:00"
-      }
-    },
-    {
       "video_id": "ikU1C6crvUw",
       "title": "🛸 The Alien Object That Flew Through Our Solar System #Shorts",
       "topic": "Oumuamua interstellar object",
@@ -4078,7 +4057,7 @@
         "views": 270,
         "likes": 6,
         "comments": 1,
-        "fetched_at": "2026-12-09T23:53:27.855431+00:00"
+        "fetched_at": "2026-12-10T01:59:33.009235+00:00"
       }
     },
     {
@@ -4099,7 +4078,7 @@
         "views": 1018,
         "likes": 32,
         "comments": 1,
-        "fetched_at": "2026-12-09T23:53:27.855431+00:00"
+        "fetched_at": "2026-12-10T01:59:33.009235+00:00"
       }
     },
     {
@@ -4121,7 +4100,7 @@
         "views": 477,
         "likes": 8,
         "comments": 0,
-        "fetched_at": "2026-12-09T23:53:27.855431+00:00"
+        "fetched_at": "2026-12-10T01:59:33.009235+00:00"
       }
     },
     {
@@ -4143,7 +4122,7 @@
         "views": 420,
         "likes": 21,
         "comments": 1,
-        "fetched_at": "2026-12-09T23:53:27.855431+00:00"
+        "fetched_at": "2026-12-10T01:59:33.009235+00:00"
       }
     },
     {
@@ -4164,7 +4143,7 @@
         "views": 402,
         "likes": 13,
         "comments": 1,
-        "fetched_at": "2026-12-09T23:53:27.855431+00:00"
+        "fetched_at": "2026-12-10T01:59:33.009235+00:00"
       }
     },
     {
@@ -4185,7 +4164,7 @@
         "views": 1160,
         "likes": 39,
         "comments": 1,
-        "fetched_at": "2026-12-09T23:53:27.855431+00:00"
+        "fetched_at": "2026-12-10T01:59:33.009235+00:00"
       }
     },
     {
@@ -4203,10 +4182,10 @@
       ],
       "uploaded_at": "2026-12-06T12:53:43.925215+00:00",
       "stats": {
-        "views": 1103,
+        "views": 1104,
         "likes": 33,
         "comments": 2,
-        "fetched_at": "2026-12-09T23:53:27.855431+00:00"
+        "fetched_at": "2026-12-10T01:59:33.009235+00:00"
       }
     },
     {
@@ -4225,10 +4204,10 @@
       ],
       "uploaded_at": "2026-12-07T05:29:17.302976+00:00",
       "stats": {
-        "views": 1142,
+        "views": 1143,
         "likes": 47,
         "comments": 1,
-        "fetched_at": "2026-12-09T23:53:27.855431+00:00"
+        "fetched_at": "2026-12-10T01:59:33.009235+00:00"
       }
     },
     {
@@ -4250,7 +4229,7 @@
         "views": 612,
         "likes": 10,
         "comments": 0,
-        "fetched_at": "2026-12-09T23:53:27.855431+00:00"
+        "fetched_at": "2026-12-10T01:59:33.009235+00:00"
       }
     },
     {
@@ -4268,10 +4247,10 @@
       ],
       "uploaded_at": "2026-12-08T22:57:26.349222+00:00",
       "stats": {
-        "views": 882,
+        "views": 887,
         "likes": 28,
         "comments": 1,
-        "fetched_at": "2026-12-09T23:53:27.855431+00:00"
+        "fetched_at": "2026-12-10T01:59:33.009235+00:00"
       }
     },
     {
@@ -4290,11 +4269,27 @@
       ],
       "uploaded_at": "2026-12-09T08:50:36.822340+00:00",
       "stats": {
-        "views": 361,
+        "views": 394,
         "likes": 8,
         "comments": 1,
-        "fetched_at": "2026-12-09T23:53:27.855431+00:00"
+        "fetched_at": "2026-12-10T01:59:33.009235+00:00"
       }
+    },
+    {
+      "video_id": "p6hziLLK5jA",
+      "title": "📡 The WOW Signal Still Can't Be Explained #Shorts",
+      "topic": "the Wow Signal from 1977",
+      "tags": [
+        "space",
+        "mystery",
+        "wow signal",
+        "aliens",
+        "shorts",
+        "science",
+        "facts"
+      ],
+      "uploaded_at": "2026-12-10T02:07:31.165008+00:00",
+      "stats": null
     }
   ]
 }

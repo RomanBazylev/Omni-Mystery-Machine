@@ -1,27 +1,6 @@
 {
   "videos": [
     {
-      "video_id": "bLMLhSF8QWs",
-      "title": "📡 The WOW Signal Still Can't Be Explained #Shorts",
-      "topic": "the Wow Signal from 1977",
-      "tags": [
-        "space",
-        "mystery",
-        "wow signal",
-        "aliens",
-        "shorts",
-        "science",
-        "facts"
-      ],
-      "uploaded_at": "2026-09-30T10:15:26.851060+00:00",
-      "stats": {
-        "views": 18,
-        "likes": 0,
-        "comments": 0,
-        "fetched_at": "2026-10-07T03:26:47.325334+00:00"
-      }
-    },
-    {
       "video_id": "rETjl9Zjmw0",
       "title": "🕳️ The Emptiest Place in Space Is Terrifying #Shorts",
       "topic": "the Bootes Void",
@@ -4056,7 +4035,7 @@
         "views": 1018,
         "likes": 32,
         "comments": 1,
-        "fetched_at": "2026-12-11T02:18:46.342948+00:00"
+        "fetched_at": "2026-12-11T09:55:46.439688+00:00"
       }
     },
     {
@@ -4078,7 +4057,7 @@
         "views": 477,
         "likes": 8,
         "comments": 0,
-        "fetched_at": "2026-12-11T02:18:46.342948+00:00"
+        "fetched_at": "2026-12-11T09:55:46.439688+00:00"
       }
     },
     {
@@ -4100,7 +4079,7 @@
         "views": 420,
         "likes": 21,
         "comments": 1,
-        "fetched_at": "2026-12-11T02:18:46.342948+00:00"
+        "fetched_at": "2026-12-11T09:55:46.439688+00:00"
       }
     },
     {
@@ -4121,7 +4100,7 @@
         "views": 402,
         "likes": 13,
         "comments": 1,
-        "fetched_at": "2026-12-11T02:18:46.342948+00:00"
+        "fetched_at": "2026-12-11T09:55:46.439688+00:00"
       }
     },
     {
@@ -4142,7 +4121,7 @@
         "views": 1160,
         "likes": 39,
         "comments": 1,
-        "fetched_at": "2026-12-11T02:18:46.342948+00:00"
+        "fetched_at": "2026-12-11T09:55:46.439688+00:00"
       }
     },
     {
@@ -4163,7 +4142,7 @@
         "views": 1103,
         "likes": 33,
         "comments": 2,
-        "fetched_at": "2026-12-11T02:18:46.342948+00:00"
+        "fetched_at": "2026-12-11T09:55:46.439688+00:00"
       }
     },
     {
@@ -4185,7 +4164,7 @@
         "views": 1145,
         "likes": 47,
         "comments": 1,
-        "fetched_at": "2026-12-11T02:18:46.342948+00:00"
+        "fetched_at": "2026-12-11T09:55:46.439688+00:00"
       }
     },
     {
@@ -4207,7 +4186,7 @@
         "views": 674,
         "likes": 11,
         "comments": 0,
-        "fetched_at": "2026-12-11T02:18:46.342948+00:00"
+        "fetched_at": "2026-12-11T09:55:46.439688+00:00"
       }
     },
     {
@@ -4225,10 +4204,10 @@
       ],
       "uploaded_at": "2026-12-08T22:57:26.349222+00:00",
       "stats": {
-        "views": 1002,
-        "likes": 31,
+        "views": 1008,
+        "likes": 32,
         "comments": 1,
-        "fetched_at": "2026-12-11T02:18:46.342948+00:00"
+        "fetched_at": "2026-12-11T09:55:46.439688+00:00"
       }
     },
     {
@@ -4247,10 +4226,10 @@
       ],
       "uploaded_at": "2026-12-09T08:50:36.822340+00:00",
       "stats": {
-        "views": 548,
+        "views": 570,
         "likes": 12,
         "comments": 1,
-        "fetched_at": "2026-12-11T02:18:46.342948+00:00"
+        "fetched_at": "2026-12-11T09:55:46.439688+00:00"
       }
     },
     {
@@ -4268,10 +4247,10 @@
       ],
       "uploaded_at": "2026-12-10T02:07:31.165008+00:00",
       "stats": {
-        "views": 968,
-        "likes": 25,
+        "views": 998,
+        "likes": 26,
         "comments": 0,
-        "fetched_at": "2026-12-11T02:18:46.342948+00:00"
+        "fetched_at": "2026-12-11T09:55:46.439688+00:00"
       }
     },
     {
@@ -4290,11 +4269,28 @@
       ],
       "uploaded_at": "2026-12-10T19:09:32.581811+00:00",
       "stats": {
-        "views": 168,
+        "views": 253,
         "likes": 5,
         "comments": 0,
-        "fetched_at": "2026-12-11T02:18:46.342948+00:00"
+        "fetched_at": "2026-12-11T09:55:46.439688+00:00"
       }
+    },
+    {
+      "video_id": "Q-SnThfBJsc",
+      "title": "🌊 36,000 Feet Deep — What Lives Down There? #Shorts",
+      "topic": "the Mariana Trench",
+      "tags": [
+        "ocean",
+        "mariana trench",
+        "deep sea",
+        "mystery",
+        "shorts",
+        "science",
+        "space",
+        "facts"
+      ],
+      "uploaded_at": "2026-12-11T10:03:53.351256+00:00",
+      "stats": null
     }
   ]
 }

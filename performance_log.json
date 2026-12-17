@@ -1,27 +1,6 @@
 {
   "videos": [
     {
-      "video_id": "J33N71-C3HY",
-      "title": "🕳️ The Emptiest Place in Space Is Terrifying #Shorts",
-      "topic": "the Bootes Void",
-      "tags": [
-        "space",
-        "bootes void",
-        "mystery",
-        "cosmos",
-        "shorts",
-        "science",
-        "facts"
-      ],
-      "uploaded_at": "2026-10-02T17:16:08.998859+00:00",
-      "stats": {
-        "views": 55,
-        "likes": 2,
-        "comments": 0,
-        "fetched_at": "2026-10-09T15:49:33.289395+00:00"
-      }
-    },
-    {
       "video_id": "MNIdDHobuBE",
       "title": "📡 The WOW Signal Still Can't Be Explained #Shorts",
       "topic": "the Wow Signal from 1977",
@@ -4123,7 +4102,7 @@
         "views": 257,
         "likes": 7,
         "comments": 0,
-        "fetched_at": "2026-12-17T17:28:10.518719+00:00"
+        "fetched_at": "2026-12-17T23:16:43.801948+00:00"
       }
     },
     {
@@ -4145,7 +4124,7 @@
         "views": 1001,
         "likes": 28,
         "comments": 0,
-        "fetched_at": "2026-12-17T17:28:10.518719+00:00"
+        "fetched_at": "2026-12-17T23:16:43.801948+00:00"
       }
     },
     {
@@ -4166,7 +4145,7 @@
         "views": 697,
         "likes": 15,
         "comments": 0,
-        "fetched_at": "2026-12-17T17:28:10.518719+00:00"
+        "fetched_at": "2026-12-17T23:16:43.801948+00:00"
       }
     },
     {
@@ -4187,7 +4166,7 @@
         "views": 299,
         "likes": 6,
         "comments": 0,
-        "fetched_at": "2026-12-17T17:28:10.518719+00:00"
+        "fetched_at": "2026-12-17T23:16:43.801948+00:00"
       }
     },
     {
@@ -4209,7 +4188,7 @@
         "views": 749,
         "likes": 23,
         "comments": 1,
-        "fetched_at": "2026-12-17T17:28:10.518719+00:00"
+        "fetched_at": "2026-12-17T23:16:43.801948+00:00"
       }
     },
     {
@@ -4230,7 +4209,7 @@
         "views": 710,
         "likes": 18,
         "comments": 2,
-        "fetched_at": "2026-12-17T17:28:10.518719+00:00"
+        "fetched_at": "2026-12-17T23:16:43.801948+00:00"
       }
     },
     {
@@ -4249,10 +4228,10 @@
       ],
       "uploaded_at": "2026-12-16T09:11:11.251865+00:00",
       "stats": {
-        "views": 175,
+        "views": 181,
         "likes": 5,
         "comments": 1,
-        "fetched_at": "2026-12-17T17:28:10.518719+00:00"
+        "fetched_at": "2026-12-17T23:16:43.801948+00:00"
       }
     },
     {
@@ -4271,10 +4250,10 @@
       ],
       "uploaded_at": "2026-12-17T04:06:01.754274+00:00",
       "stats": {
-        "views": 316,
-        "likes": 9,
+        "views": 378,
+        "likes": 10,
         "comments": 0,
-        "fetched_at": "2026-12-17T17:28:10.518719+00:00"
+        "fetched_at": "2026-12-17T23:16:43.801948+00:00"
       }
     },
     {
@@ -4291,6 +4270,28 @@
         "facts"
       ],
       "uploaded_at": "2026-12-17T17:35:02.267118+00:00",
+      "stats": {
+        "views": 88,
+        "likes": 2,
+        "comments": 0,
+        "fetched_at": "2026-12-17T23:16:43.801948+00:00"
+      }
+    },
+    {
+      "video_id": "e_ZWUFtm13w",
+      "title": "🌊 36,000 Feet Deep — What Lives Down There? #Shorts",
+      "topic": "the Mariana Trench",
+      "tags": [
+        "ocean",
+        "mariana trench",
+        "deep sea",
+        "mystery",
+        "shorts",
+        "science",
+        "facts",
+        "space"
+      ],
+      "uploaded_at": "2026-12-17T23:25:37.206799+00:00",
       "stats": null
     }
   ]

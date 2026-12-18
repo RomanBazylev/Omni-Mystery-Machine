@@ -1,27 +1,6 @@
 {
   "videos": [
     {
-      "video_id": "MNIdDHobuBE",
-      "title": "📡 The WOW Signal Still Can't Be Explained #Shorts",
-      "topic": "the Wow Signal from 1977",
-      "tags": [
-        "space",
-        "mystery",
-        "wow signal",
-        "aliens",
-        "shorts",
-        "science",
-        "facts"
-      ],
-      "uploaded_at": "2026-10-02T23:35:56.285063+00:00",
-      "stats": {
-        "views": 127,
-        "likes": 6,
-        "comments": 0,
-        "fetched_at": "2026-10-09T17:45:43.388964+00:00"
-      }
-    },
-    {
       "video_id": "vxg1XTGjndI",
       "title": "🛸 The Alien Object That Flew Through Our Solar System #Shorts",
       "topic": "Oumuamua interstellar object",
@@ -4102,7 +4081,7 @@
         "views": 257,
         "likes": 7,
         "comments": 0,
-        "fetched_at": "2026-12-17T23:16:43.801948+00:00"
+        "fetched_at": "2026-12-18T03:19:11.320156+00:00"
       }
     },
     {
@@ -4124,7 +4103,7 @@
         "views": 1001,
         "likes": 28,
         "comments": 0,
-        "fetched_at": "2026-12-17T23:16:43.801948+00:00"
+        "fetched_at": "2026-12-18T03:19:11.320156+00:00"
       }
     },
     {
@@ -4145,7 +4124,7 @@
         "views": 697,
         "likes": 15,
         "comments": 0,
-        "fetched_at": "2026-12-17T23:16:43.801948+00:00"
+        "fetched_at": "2026-12-18T03:19:11.320156+00:00"
       }
     },
     {
@@ -4166,7 +4145,7 @@
         "views": 299,
         "likes": 6,
         "comments": 0,
-        "fetched_at": "2026-12-17T23:16:43.801948+00:00"
+        "fetched_at": "2026-12-18T03:19:11.320156+00:00"
       }
     },
     {
@@ -4188,7 +4167,7 @@
         "views": 749,
         "likes": 23,
         "comments": 1,
-        "fetched_at": "2026-12-17T23:16:43.801948+00:00"
+        "fetched_at": "2026-12-18T03:19:11.320156+00:00"
       }
     },
     {
@@ -4206,10 +4185,10 @@
       ],
       "uploaded_at": "2026-12-14T20:19:36.866786+00:00",
       "stats": {
-        "views": 710,
+        "views": 712,
         "likes": 18,
         "comments": 2,
-        "fetched_at": "2026-12-17T23:16:43.801948+00:00"
+        "fetched_at": "2026-12-18T03:19:11.320156+00:00"
       }
     },
     {
@@ -4228,10 +4207,10 @@
       ],
       "uploaded_at": "2026-12-16T09:11:11.251865+00:00",
       "stats": {
-        "views": 181,
+        "views": 189,
         "likes": 5,
         "comments": 1,
-        "fetched_at": "2026-12-17T23:16:43.801948+00:00"
+        "fetched_at": "2026-12-18T03:19:11.320156+00:00"
       }
     },
     {
@@ -4250,10 +4229,10 @@
       ],
       "uploaded_at": "2026-12-17T04:06:01.754274+00:00",
       "stats": {
-        "views": 378,
-        "likes": 10,
+        "views": 460,
+        "likes": 11,
         "comments": 0,
-        "fetched_at": "2026-12-17T23:16:43.801948+00:00"
+        "fetched_at": "2026-12-18T03:19:11.320156+00:00"
       }
     },
     {
@@ -4271,10 +4250,10 @@
       ],
       "uploaded_at": "2026-12-17T17:35:02.267118+00:00",
       "stats": {
-        "views": 88,
+        "views": 132,
         "likes": 2,
         "comments": 0,
-        "fetched_at": "2026-12-17T23:16:43.801948+00:00"
+        "fetched_at": "2026-12-18T03:19:11.320156+00:00"
       }
     },
     {
@@ -4292,6 +4271,28 @@
         "space"
       ],
       "uploaded_at": "2026-12-17T23:25:37.206799+00:00",
+      "stats": {
+        "views": 103,
+        "likes": 3,
+        "comments": 0,
+        "fetched_at": "2026-12-18T03:19:11.320156+00:00"
+      }
+    },
+    {
+      "video_id": "Q7qBQaBWr3M",
+      "title": "🛸 The Alien Object That Flew Through Our Solar System #Shorts",
+      "topic": "Oumuamua interstellar object",
+      "tags": [
+        "oumuamua",
+        "aliens",
+        "space",
+        "interstellar",
+        "mystery",
+        "shorts",
+        "science",
+        "facts"
+      ],
+      "uploaded_at": "2026-12-18T03:24:29.500856+00:00",
       "stats": null
     }
   ]
